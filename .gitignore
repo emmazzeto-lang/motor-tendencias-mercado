@@ -1,0 +1,14 @@
+# Ignorar ambiente virtual
+venv/
+bin/
+Scripts/
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ignorar variáveis de ambiente
+.env
+
+# Ignorar dados locais
+data/
